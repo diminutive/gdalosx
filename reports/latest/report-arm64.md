@@ -1,6 +1,6 @@
 # CRAN macOS GDAL report: arm64
 
-Generated 2026-10-20 14:11 UTC by `scripts/report.R`.
+Generated 2026-11-01 10:25 UTC by `scripts/report.R`.
 
 ## Environment
 
@@ -9,10 +9,10 @@ Generated 2026-10-20 14:11 UTC by `scripts/report.R`.
 | macOS | 26.6.2 |
 | machine | arm64 |
 | Xcode | Xcode 26.6 |
-| R | R version 4.6.1 (2026-06-24) |
+| R | R version 4.6.2 (2026-10-29) |
 | R platform | aarch64-apple-darwin23 |
 | CRAN repo | https://cran.rstudio.com |
-| runner image | macos26 20261013.0424.1 |
+| runner image | macos26 20261026.0455.2 |
 
 ## Packages and the libraries they link
 
@@ -315,19 +315,19 @@ GDAL 3.8.5, released 2024/04/02
 
 | probe | ok | detail | seconds |
 |---|---|---|---|
-| raster read via /vsicurl/ (GDAL autotest byte.tif) | yes | 50706 | 0.68 |
-| raster write+read GTiff | yes | 8390656 | 0.03 |
-| raster write+read COG | yes | 8390656 | 0.02 |
+| raster read via /vsicurl/ (GDAL autotest byte.tif) | yes | 50706 | 1.27 |
+| raster write+read GTiff | yes | 8390656 | 0.06 |
+| raster write+read COG | yes | 8390656 | 0.03 |
 | raster write+read netCDF | yes | 8390656 | 0.02 |
 | raster write+read Zarr | yes | 8390656 | 0.01 |
-| raster write+read GPKG | yes | 8390656 | 0.01 |
-| raster write+read JP2OpenJPEG | yes | 8388608 | 0.01 |
-| vector write+read GPKG | yes | 100 | 0.01 |
-| vector write+read FlatGeobuf | yes | 100 | 0 |
+| raster write+read GPKG | yes | 8390656 | 0.03 |
+| raster write+read JP2OpenJPEG | yes | 8388608 | 0.02 |
+| vector write+read GPKG | yes | 100 | 0.04 |
+| vector write+read FlatGeobuf | yes | 100 | 0.01 |
 | vector write+read GeoJSON | yes | 100 | 0.01 |
-| vector write+read Parquet | no | Driver not available.  | 0 |
+| vector write+read Parquet | no | Driver not available.  | 0.01 |
 | vector write+read Arrow | no | Driver not available.  | 0 |
-| vector write+read OpenFileGDB | yes | 100 | 0.02 |
+| vector write+read OpenFileGDB | yes | 100 | 0.03 |
 
 ## Recipe libraries published for CRAN macOS builds
 
