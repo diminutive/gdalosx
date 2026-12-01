@@ -1,18 +1,18 @@
-# CRAN macOS GDAL report: arm64
+# CRAN macOS GDAL report: x86_64
 
-Generated 2026-11-01 10:25 UTC by `scripts/report.R`.
+Generated 2026-12-01 20:57 UTC by `scripts/report.R`.
 
 ## Environment
 
 | item | value |
 |---|---|
-| macOS | 26.6.2 |
-| machine | arm64 |
-| Xcode | Xcode 26.6 |
+| macOS | 15.7.9 |
+| machine | x86_64 |
+| Xcode | Xcode 16.4 |
 | R | R version 4.6.2 (2026-10-29) |
-| R platform | aarch64-apple-darwin23 |
+| R platform | x86_64-apple-darwin20 |
 | CRAN repo | https://cran.rstudio.com |
-| runner image | macos26 20261026.0455.2 |
+| runner image | macos15 20260824.0482.1 |
 
 ## Packages and the libraries they link
 
@@ -20,10 +20,10 @@ Each CRAN binary carries its own static copy of the libraries; they can differ.
 
 | package | version | built | GDAL | PROJ | GEOS |
 |---|---|---|---|---|---|
-| sf | 1.1-3 | R 4.6.1; aarch64-apple-darwin23; 2026-09-16 23:34:37 UTC; unix | 3.8.5 | 9.5.1 | 3.13.0 |
-| terra | 1.9-50 | R 4.6.1; aarch64-apple-darwin23; 2026-09-16 22:43:34 UTC; unix | 3.8.5 | 9.5.1 | 3.13.0 |
-| gdalraster | 2.7.0 | R 4.6.1; aarch64-apple-darwin23; 2026-09-23 04:24:35 UTC; unix | 3.8.5 | 9.5.1 | 3.13.0 |
-| vapour | 0.16.0 | R 4.6.0; aarch64-apple-darwin23; 2026-04-26 03:02:39 UTC; unix | 3.8.5 |  |  |
+| sf | 1.1-3 | R 4.6.1; x86_64-apple-darwin20; 2026-09-11 09:27:28 UTC; unix | 3.8.5 | 9.5.1 | 3.14.1 |
+| terra | 1.9-60 | R 4.6.1; x86_64-apple-darwin20; 2026-11-20 20:17:44 UTC; unix | 3.8.5 | 9.5.1 | 3.14.1 |
+| gdalraster | 2.7.0 | R 4.6.1; x86_64-apple-darwin20; 2026-09-22 20:26:15 UTC; unix | 3.8.5 | 9.5.1 | 3.14.1 |
+| vapour | 0.20.0 | R 4.6.1; x86_64-apple-darwin20; 2026-11-26 11:13:01 UTC; unix | 3.8.5 |  |  |
 
 GDAL release string (gdalraster): `
 GDAL 3.8.5, released 2024/04/02
@@ -315,28 +315,28 @@ GDAL 3.8.5, released 2024/04/02
 
 | probe | ok | detail | seconds |
 |---|---|---|---|
-| raster read via /vsicurl/ (GDAL autotest byte.tif) | yes | 50706 | 1.27 |
+| raster read via /vsicurl/ (GDAL autotest byte.tif) | yes | 50706 | 1.43 |
 | raster write+read GTiff | yes | 8390656 | 0.06 |
-| raster write+read COG | yes | 8390656 | 0.03 |
+| raster write+read COG | yes | 8390656 | 0.04 |
 | raster write+read netCDF | yes | 8390656 | 0.02 |
-| raster write+read Zarr | yes | 8390656 | 0.01 |
-| raster write+read GPKG | yes | 8390656 | 0.03 |
+| raster write+read Zarr | yes | 8390656 | 0.02 |
+| raster write+read GPKG | yes | 8390656 | 0.04 |
 | raster write+read JP2OpenJPEG | yes | 8388608 | 0.02 |
-| vector write+read GPKG | yes | 100 | 0.04 |
+| vector write+read GPKG | yes | 100 | 0.03 |
 | vector write+read FlatGeobuf | yes | 100 | 0.01 |
-| vector write+read GeoJSON | yes | 100 | 0.01 |
-| vector write+read Parquet | no | Driver not available.  | 0.01 |
+| vector write+read GeoJSON | yes | 100 | 0.03 |
+| vector write+read Parquet | no | Driver not available.  | 0 |
 | vector write+read Arrow | no | Driver not available.  | 0 |
-| vector write+read OpenFileGDB | yes | 100 | 0.03 |
+| vector write+read OpenFileGDB | yes | 100 | 0.06 |
 
 ## Recipe libraries published for CRAN macOS builds
 
-Newest tarball of each library in <https://mac.r-project.org/bin/darwin20/arm64/>. This is what is *available* to
+Newest tarball of each library in <https://mac.r-project.org/bin/darwin20/x86_64/>. This is what is *available* to
 CRAN's macOS builders, not necessarily what a given package binary was linked against.
 
 | library | newest |
 |---|---|
-| gdal | 3.8.5 |
+| gdal | 3.10.1 |
 | proj | 9.5.1 |
 | geos | 3.14.1 |
 | sqlite3 | 3.48.0 |

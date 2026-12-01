@@ -1,6 +1,6 @@
 # CRAN macOS GDAL report: x86_64
 
-Generated 2026-11-01 10:25 UTC by `scripts/report.R`.
+Generated 2026-12-01 20:57 UTC by `scripts/report.R`.
 
 ## Environment
 
@@ -21,9 +21,9 @@ Each CRAN binary carries its own static copy of the libraries; they can differ.
 | package | version | built | GDAL | PROJ | GEOS |
 |---|---|---|---|---|---|
 | sf | 1.1-3 | R 4.6.1; x86_64-apple-darwin20; 2026-09-11 09:27:28 UTC; unix | 3.8.5 | 9.5.1 | 3.14.1 |
-| terra | 1.9-50 | R 4.6.1; x86_64-apple-darwin20; 2026-09-08 17:37:17 UTC; unix | 3.8.5 | 9.5.1 | 3.14.1 |
+| terra | 1.9-60 | R 4.6.1; x86_64-apple-darwin20; 2026-11-20 20:17:44 UTC; unix | 3.8.5 | 9.5.1 | 3.14.1 |
 | gdalraster | 2.7.0 | R 4.6.1; x86_64-apple-darwin20; 2026-09-22 20:26:15 UTC; unix | 3.8.5 | 9.5.1 | 3.14.1 |
-| vapour | 0.16.0 | R 4.6.0; x86_64-apple-darwin20; 2026-04-28 00:30:01 UTC; unix | 3.8.5 |  |  |
+| vapour | 0.20.0 | R 4.6.1; x86_64-apple-darwin20; 2026-11-26 11:13:01 UTC; unix | 3.8.5 |  |  |
 
 GDAL release string (gdalraster): `
 GDAL 3.8.5, released 2024/04/02
@@ -35,8 +35,8 @@ GDAL 3.8.5, released 2024/04/02
 |---|---|
 | sf PROJ search paths | /Users/runner/work/_temp/Library/sf/proj |
 | sf PROJ network enabled | FALSE |
-| PROJ_LIB / PROJ_DATA env | /Users/runner/work/_temp/Library/vapour/proj  |
-| GDAL_DATA env | /Users/runner/work/_temp/Library/vapour/gdal |
+| PROJ_LIB / PROJ_DATA env |   |
+| GDAL_DATA env | /Users/runner/work/_temp/Library/gdalraster/gdal |
 | EPSG:7844 resolves | TRUE |
 | 4326 -> 3031 transform finite | TRUE |
 
@@ -315,19 +315,19 @@ GDAL 3.8.5, released 2024/04/02
 
 | probe | ok | detail | seconds |
 |---|---|---|---|
-| raster read via /vsicurl/ (GDAL autotest byte.tif) | yes | 50706 | 0.73 |
-| raster write+read GTiff | yes | 8390656 | 0.14 |
-| raster write+read COG | yes | 8390656 | 0.07 |
-| raster write+read netCDF | yes | 8390656 | 0.04 |
-| raster write+read Zarr | yes | 8390656 | 0.04 |
-| raster write+read GPKG | yes | 8390656 | 0.07 |
-| raster write+read JP2OpenJPEG | yes | 8388608 | 0.04 |
-| vector write+read GPKG | yes | 100 | 0.16 |
-| vector write+read FlatGeobuf | yes | 100 | 0.02 |
-| vector write+read GeoJSON | yes | 100 | 0.05 |
-| vector write+read Parquet | no | Driver not available.  | 0.01 |
-| vector write+read Arrow | no | Driver not available.  | 0.01 |
-| vector write+read OpenFileGDB | yes | 100 | 0.09 |
+| raster read via /vsicurl/ (GDAL autotest byte.tif) | yes | 50706 | 1.43 |
+| raster write+read GTiff | yes | 8390656 | 0.06 |
+| raster write+read COG | yes | 8390656 | 0.04 |
+| raster write+read netCDF | yes | 8390656 | 0.02 |
+| raster write+read Zarr | yes | 8390656 | 0.02 |
+| raster write+read GPKG | yes | 8390656 | 0.04 |
+| raster write+read JP2OpenJPEG | yes | 8388608 | 0.02 |
+| vector write+read GPKG | yes | 100 | 0.03 |
+| vector write+read FlatGeobuf | yes | 100 | 0.01 |
+| vector write+read GeoJSON | yes | 100 | 0.03 |
+| vector write+read Parquet | no | Driver not available.  | 0 |
+| vector write+read Arrow | no | Driver not available.  | 0 |
+| vector write+read OpenFileGDB | yes | 100 | 0.06 |
 
 ## Recipe libraries published for CRAN macOS builds
 
